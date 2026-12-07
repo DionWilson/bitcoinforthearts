@@ -1,0 +1,205 @@
+YOUTUBE UPLOAD DETAILS - Dion Wilson at Bitcoin Arts Park, Midwest Bitcoin Summit 2026
+
+UPLOAD STATUS: Ready to paste. Video is uploaded at https://youtu.be/GlMk8UYVUNg (private).
+Shot at the Midwest Bitcoin Summit in Columbus, Ohio, outside Bitcoin Arts Park, with
+Shipwreck Sean's paintings behind Dion.
+The video opens on the "Culture is who we are" close as a cold open.
+No timestamps came with the transcript, so there are no chapters below. Add them in
+YouTube Studio if you want them. The first mark has to be 0:00.
+
+FORM
+- Made for kids: No
+- Paid promotion: No
+- AI use: No. This is a recorded interview.
+- Category: Nonprofits & Activism
+- Playlist: Bitcoin For The Arts (or the Midwest Bitcoin Summit playlist, if one exists)
+- Video language: English
+- Caption certification: None
+- License: Standard YouTube License
+- Allow embedding: yes
+- Publish to subscriptions feed and notify subscribers: yes, when you take it off private
+- Comments: On
+- Recording date: September 2026. Location: Columbus, Ohio
+- Collaboration: skip
+
+
+=== TITLE ===
+
+Culture Is Who We Are: Dion Wilson on Bitcoin For The Arts, Midwest Bitcoin Summit
+
+
+=== TITLE (BACKUP OPTIONS) ===
+
+- Why Bitcoin Has Everything to Do With Art: Dion Wilson at the Midwest Bitcoin Summit
+- When Someone Else Decides Your Worth: Dion Wilson on Bitcoin and Artists
+- What Is Bitcoin For The Arts? Dion Wilson at Bitcoin Arts Park
+
+
+=== DESCRIPTION ===
+
+Culture is who we are. It is what makes us smile, what makes us cry, and what makes us human.
+
+At the Midwest Bitcoin Summit in Columbus, Ohio, Bitcoin For The Arts founder and executive director Dion Wilson sat down outside Bitcoin Arts Park, our first booth on a conference floor, with Shipwreck Sean's paintings behind him. It was our first time at the Summit. We brought visual artists, performers, storytellers, filmmakers, and the developers building tools for them.
+
+In this short interview, Dion explains what Bitcoin has to do with art. Bitcoin is money, and most artists are paid in a money that keeps changing. When a fan tips an artist through a centralized platform, the platform sets the rules, takes its cut, and decides when to pay. By the time the money arrives, it is less, and it buys less. Bitcoin lets the audience pay the artist directly. When Ainsley Costello performs, anyone in the room can scan the QR code on the screen behind her and pay her straight from a Lightning wallet.
+
+He also covers what Bitcoin For The Arts does for artists: spaces to show the work, a network to collaborate, and education on sovereign tools like Nostr, Wavlake, and IndeeHub. And he explains why this matters to people who are not artists, because everyone comes from a culture.
+
+Bitcoin For The Arts is a 501(c)(3) nonprofit. Donations are tax-deductible as allowed by law. We accept cash, bitcoin, and stock, and we pay our artist grants in bitcoin. Every gift follows our model: 55% to artist grants, 30% to programs and education, 10% to operations, and 5% to our long-term HODL vault. Each grant is tied to a transaction ID, so anyone can verify on-chain where the funding went.
+
+Watch: https://youtu.be/GlMk8UYVUNg
+
+IN THIS INTERVIEW:
+- Culture is who we are
+- What Bitcoin has to do with art
+- Sound money, and a money that keeps changing
+- Paying an artist directly from the audience
+- Why a tip on YouTube is not the same thing
+- When someone else decides your worth
+- What Bitcoin For The Arts provides artists
+- Nostr, Wavlake, and IndeeHub
+- A place to learn and get started
+- Why this matters if you are not an artist
+- Tax-deductible giving, and on-chain transparency
+- Where every gift goes: 55, 30, 10, 5
+- The HODL vault, and building for the long term
+
+ABOUT BITCOIN FOR THE ARTS:
+Bitcoin For The Arts, Inc. is a 501(c)(3) nonprofit empowering artists with Bitcoin grants, education, and sovereign funding tools. The first nonprofit paying artists exclusively in Bitcoin.
+
+Website: https://www.bitcoinforthearts.org
+Donate: https://www.bitcoinforthearts.org/donate
+Join the Sovereign Circle: https://www.bitcoinforthearts.org/donate/monthly
+Give stock: https://www.bitcoinforthearts.org/donate/guides/securities
+Free class, What Is Money?: https://www.bitcoinforthearts.org/education/webinar#signup
+Stories: https://www.bitcoinforthearts.org/stories
+Apply for a grant: https://www.bitcoinforthearts.org/grants/apply
+Substack: https://substack.com/@bitcoinforthearts
+X: https://x.com/Bitcoinfta
+Nostr: https://primal.net/p/npub15rnn220qfdyhpgv9apjt38nadc0dzj8a7zpcrd2q4spq5apvvt2suswnaw
+
+
+=== TAGS ===
+
+Bitcoin,Bitcoin For The Arts,Dion Wilson,Midwest Bitcoin Summit,Bitcoin Arts Park,Shipwreck Sean,Ainsley Costello,sound money,Lightning,Nostr,Wavlake,IndeeHub,value for value,artists,culture,501c3,nonprofit,artist grants,HODL,Columbus Ohio
+
+
+=== PINNED COMMENT ===
+
+Where every gift to Bitcoin For The Arts goes: 55% to artist grants, 30% to programs and education, 10% to operations, and 5% to our long-term HODL vault.
+
+Donations are tax-deductible as allowed by law. Give once or monthly:
+https://www.bitcoinforthearts.org/donate
+
+
+=== THUMBNAIL TEXT ===
+
+Option 1: "Culture Is Who We Are"
+Option 2: "Who Decides Your Worth?"
+Option 3: "Bitcoin Has Everything to Do With Art"
+
+
+=== END SCREEN ===
+
+Last 20 seconds:
+1. Subscribe
+2. Link: https://www.bitcoinforthearts.org/donate
+3. Video: Share Your Bitcoin Journey, Episode 21, Abel James (https://youtu.be/M-4J50M_mt4)
+
+If Link is not offered, the channel site is not associated yet. Use a second video element instead.
+
+
+=== CARDS ===
+
+Link cards only work for bitcoinforthearts.org. Keep each teaser under 30 characters.
+
+1. When Dion explains sound money.
+   Type: Link
+   URL: https://www.bitcoinforthearts.org/education/webinar#signup
+   Teaser: Free class: What Is Money?
+
+2. When Dion names Nostr, Wavlake, and IndeeHub.
+   Type: Link
+   URL: https://www.bitcoinforthearts.org/stories
+   Teaser: Artists using these tools
+
+3. When Dion gives the 55, 30, 10, 5 model.
+   Type: Link
+   URL: https://www.bitcoinforthearts.org/donate
+   Teaser: Support an artist
+
+
+=== SUBTITLES ===
+
+Add English. Let YouTube generate them, then fix the names below.
+
+
+=== CAPTIONS ===
+
+- Dion Wilson
+- Bitcoin For The Arts
+- Midwest Bitcoin Summit
+- Ainsley Costello
+- Nostr
+- Wavlake (the transcript has "WavLake")
+- IndeeHub (the transcript has "Indeed Hub")
+- 501(c)(3)
+- HODL
+
+
+=== SOCIAL POSTS ===
+
+Post these when the video is public. Until then the link opens as private.
+
+--- X ---
+
+Culture is who we are.
+
+Dion Wilson at Bitcoin Arts Park, Midwest Bitcoin Summit, on why Bitcoin has everything to do with art.
+
+https://youtu.be/GlMk8UYVUNg
+
+
+--- X, second post ---
+
+"One of the biggest downsides of being an artist is when someone else gets to decide your worth. Bitcoin eliminates that."
+
+Dion Wilson, at the Midwest Bitcoin Summit.
+https://youtu.be/GlMk8UYVUNg
+
+
+--- NOSTR ---
+
+Culture is who we are. It is what makes us human.
+
+Our founder Dion Wilson, sitting outside Bitcoin Arts Park at the Midwest Bitcoin Summit with Shipwreck Sean's paintings behind him, on why artists need a money no one else controls.
+
+https://youtu.be/GlMk8UYVUNg
+
+
+--- LINKEDIN ---
+
+At the Midwest Bitcoin Summit in Columbus, Bitcoin For The Arts brought working artists onto a conference floor for the first time. Our founder and executive director, Dion Wilson, sat down outside Bitcoin Arts Park to explain why.
+
+When a fan tips an artist through a platform, the platform sets the rules and decides when to pay. By the time the money arrives, it buys less. Bitcoin lets the audience pay the artist directly, and lets the artist decide their own worth.
+
+Bitcoin For The Arts is a 501(c)(3). Every gift follows one model: 55% to artist grants, 30% to programs and education, 10% to operations, and 5% to a long-term HODL vault. Every grant is tied to a transaction ID anyone can verify.
+
+https://youtu.be/GlMk8UYVUNg
+
+
+--- INSTAGRAM ---
+
+"Culture is who we are. It's what makes our heart beat."
+
+Dion Wilson, outside Bitcoin Arts Park at the Midwest Bitcoin Summit, on why Bitcoin has everything to do with art. Link in bio.
+
+
+=== NOTES ===
+
+- Title is 82 characters. YouTube's limit is 100.
+- The transcript still has the interviewer's asides ("repeat my question back to me") and the first allocation answer, where Dion says 55, 30, 15, 5 and then corrects it to 55, 30, 10, 5. If the wrong numbers are still in the cut, trim that take. If they stay, the description and the pinned comment give the correct model.
+- "Tax-deductible as allowed by law" is the safe phrasing. Do not promise a deduction.
+- Dion says Bitcoin has been around for 17 years. The genesis block was January 2009, so that is right for 2026.
+- The painter is spelled "Shipwreck Sean" across the site. Confirm before tagging.
+- No em dashes anywhere in the paste-ready text.
