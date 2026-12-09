@@ -1,0 +1,106 @@
+Share Your Bitcoin Journey: Episode 23 - Lucas Hagan
+Interview Questions
+
+Episode: 23 (adjust if numbering shifts). Michael Weymans records first, on December 13.
+Guest: Lucas Hagan, lucasthagan@gmail.com
+Instagram: https://www.instagram.com/lucas_hagan
+Discipline: Music. Recording, mixing, and audio engineering
+Format: Video interview. Share Your Bitcoin Journey house format
+Proposed date: Wednesday, December 16, 2026, 5:00 PM Eastern (3:00 PM Mountain).
+  Not confirmed yet. Lucas is on Mountain time and free weekdays after 3 PM.
+Runtime: 45 minutes to 1 hour
+
+Format note (Dion only): Hold the name until "welcome to the show, Lucas."
+Two beats per question. One short premise and one short question. If an answer
+runs long, do not add a follow-up. Move to the next number so the episode stays
+inside the hour.
+
+
+HOST INTRO (spoken on camera before Q1)
+
+  Welcome to another episode of Share Your Bitcoin Journey presented by
+  Bitcoin for the Arts. I am Dion Wilson, the founder and executive director
+  for Bitcoin for the Arts, a 501(c)(3) nonprofit empowering artists with
+  Bitcoin grants, education, and sovereign funding tools.
+
+  Today, we have the pleasure of speaking with a 20-year-old musician and
+  audio engineer who grew up with Bitcoin at the dinner table. He first heard
+  about it from his father at 14, when his dad was interviewing people like
+  Andreas Antonopoulos, Lyn Ulbricht, and Jameson Lopp. By 17 he was taking
+  it seriously.
+
+  At 19 he took his first Bitcoin internship in Próspera, a free market city
+  project on the island of Roatán, Honduras, where Bitcoin is legal tender.
+  He helped organize a Bitcoin conference there. Today he is studying at the
+  Conservatory of Recording Arts and Sciences in Arizona, working to make
+  recording, mixing, and audio his living.
+
+  In this conversation, he shares his personal journey from a kid listening
+  in on his father's interviews to an engineer behind the board, what he
+  learned living in a city where Bitcoin is money, and why he believes Nostr,
+  Wavlake, and open source music players can make the music industry better.
+  His story is young, curious, and already built on a Bitcoin standard.
+
+  Without further ado, welcome to the show, Lucas.
+
+
+Background research (for your prep, not the show):
+- From his submission. Discovered Bitcoin through his father at about 14.
+  His father was interviewing Andreas Antonopoulos, Lyn Ulbricht, and Jameson
+  Lopp. Ask Lucas what his father's show or outlet was before naming it on air.
+- Got serious about Bitcoin at about 17.
+- At 19, first Bitcoin internship, living in Próspera on Roatán, Honduras.
+  Próspera is a charter city (a ZEDE under Honduran law). Bitcoin is legal
+  tender there. He helped organize a Bitcoin conference. Ask him its name
+  before naming it on air.
+- Now 20. Studying at the Conservatory of Recording Arts and Sciences (CRAS)
+  in Arizona. Goal: recording, mixing, or audio work as his main income.
+- Interested in Nostr and open source music players, Wavlake and Tunestr.
+  ("Tunstr" in his submission. Confirm the spelling with him.)
+- Lives on Mountain time. Contact window: weekends anytime, weekdays after 3 PM.
+- Do not guess at his own music releases or credits. Ask him in Q4.
+
+
+QUESTIONS
+
+1. Lucas, welcome to Share Your Bitcoin Journey. You are 20, and you have been around Bitcoin for six years. Where does your story actually begin?
+
+2. Music came before the money. What were you playing or recording as a kid, and who got you started?
+
+3. Your father was interviewing Andreas Antonopoulos, Lyn Ulbricht, and Jameson Lopp when you were 14. What was it like to grow up with those conversations happening in the next room?
+
+4. Which of those voices stuck with you, and what did you hear that a 14-year-old was not supposed to understand yet?
+
+5. You said you got serious at 17. What changed between hearing about Bitcoin and believing it?
+
+6. Most people your age meet Bitcoin as a price chart. How do you explain it to friends who only know it as a number?
+
+7. At 19 you moved to Próspera, on Roatán, for your first Bitcoin internship. Why did you say yes?
+
+8. Bitcoin is legal tender there. What did daily life look like when you could actually pay for things in sats?
+
+9. You helped organize a Bitcoin conference in Próspera. What did you learn about building a room that people want to show up to?
+
+10. You were surrounded by very experienced Bitcoiners. Who taught you something you still use today?
+
+11. Now you are at the Conservatory of Recording Arts and Sciences in Arizona. Why recording and mixing, and not only performing?
+
+12. The engineer is often the least visible person on a record. How does someone behind the board get paid fairly today?
+
+13. What are your classmates being told about how to make a living in audio, and what do you know that they might not?
+
+14. You want audio to be your main source of income. What does that path look like if you build it on Bitcoin from day one?
+
+15. You are excited about Nostr. What does an open protocol give a musician that a platform account never will?
+
+16. Wavlake and Tunestr let listeners pay artists directly in sats. What changes when a fan can send money to the song itself?
+
+17. Value for value can also split a payment between the artist, the producer, and the engineer. What would that mean for someone in your seat?
+
+18. You believe Bitcoin and open source can transform the music industry into something better. What is the first thing you would fix?
+
+19. If a young musician watching this wanted to start today, what is the one tool you would hand them first?
+
+20. Five years from now, the studio, the music, and you. Where do you want to be, and where does Bitcoin sit in that picture?
+
+21. Last question. We ask every guest this. If a $500 to $2,000 Bitcoin micro-grant from Bitcoin for the Arts landed in your wallet tomorrow, what would it unlock for you as a creator?
