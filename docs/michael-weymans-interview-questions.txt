@@ -4,6 +4,7 @@ Interview Questions
 Episode: next open number (Lucas Hagan is penciled in as 22)
 Guest: Michael Weymans, X @thebitjourney
 Book: The Bitcoin Journey: The Enlightening Path from Doubt to Conviction
+  Publisher: Konsensus Network
   Launches December 18, 2026. Hardcover, softcover, and eBook. Kindle pre-orders are live.
   https://thebitcoinjourney.org
 Format: Video interview. Share Your Bitcoin Journey house format
@@ -41,8 +42,8 @@ HOST INTRO (spoken on camera before Q1)
   a novel. The Bitcoin Journey: The Enlightening Path from Doubt to
   Conviction follows two friends across a decade of their lives. Chris, who
   borrows money to buy bitcoin near the peak of a boom, and Peter, an
-  accountant who keeps a list of reasons why Bitcoin must fail. The book
-  launches December 18.
+  accountant who keeps a list of reasons why Bitcoin must fail. The book is
+  published by Konsensus Network and launches December 18.
 
   In this conversation, he shares his personal journey from buying his first
   bitcoin in 2016, convinced he was late, to writing the book he hopes people
@@ -78,8 +79,7 @@ Background research (for your prep, not the show):
   most of my working time to this one project. Writing a book."
 - His editor is Philip Charter (@HumanWriter21), our past guest and the
   founder of Freedom Guild. They met in person at BTC Prague in June 2026.
-  He also thanked @KonsensusN when the site launched. Ask whether Konsensus
-  Network is the publisher before saying so on air.
+- Publisher: Konsensus Network (@KonsensusN), confirmed by Dion.
 - Themes he posts about: tulip mania as a misread story, unit bias ("millions
   of frog tokens"), Brandolini's Law, Bitcoin as "a gateway drug to financial
   literacy," the marshmallow test and time preference, and starting with why
