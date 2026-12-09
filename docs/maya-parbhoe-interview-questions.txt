@@ -1,0 +1,224 @@
+Share Your Bitcoin Journey: Maya Parbhoe
+Interview Questions
+
+Episode: 24 (adjust if numbering shifts)
+Guest: Maya Parbhoe, maya@mybitcoinfuture.com
+  X https://x.com/MayaPar25
+  Instagram https://www.instagram.com/mayapar25
+  Nostr npub1h0fd5xu8rfhwdkkjr78ssdhm7rdjyf97hhjqr9acwv77ux0uvf8q23kvcg
+  Primal https://primal.net/mayaparbhoe
+Recording: Sunday, January 10, 2027, 10:30 AM Eastern (12:30 PM in Paramaribo)
+  Zoom: https://us02web.zoom.us/j/89454912131?pwd=wGuVd4M8sWD0Ca6SaXvoFDftPkPwYj.1
+  Meeting ID 894 5491 2131, passcode 521280
+Format: Video interview. Share Your Bitcoin Journey house format
+Runtime: about 1 hour
+
+TITLE OPTIONS
+- Share Your Bitcoin Journey: Maya Parbhoe, The Art of Building a Country
+- Share Your Bitcoin Journey: Maya Parbhoe, Daedalus Built the Wings
+- Share Your Bitcoin Journey: Maya Parbhoe, A Better Suriname Is a Choice
+- Share Your Bitcoin Journey: Maya Parbhoe, Owange B
+
+
+INTERNAL. Dion only.
+------------------------------------------------------------
+This is our most notable guest so far. The goal is an episode the Bitcoin
+community has not heard before, and one our audience learns from.
+
+What every other show has already covered (do not lead with these):
+- Her father, Winod Parbhoe, murdered in 2001 days after he exposed
+  corruption at the country's largest bank, and the 20-year lawsuit.
+- OuroX, the Oxford Fintech Lab, Liquid, and the Suriname stock exchange.
+- Whalepool, Samson Mow's 2023 visit, and the 2025 presidential run.
+- The plan to put Suriname on a Bitcoin standard.
+Bitcoin Magazine (Frank Corva, July 2024), Stephan Livera (SLP625), Love is
+Bitcoin, Bitcoin Infinity Show #123, Cafe Bitcoin, and The Marc My Words Show
+(February 2026) all walk this ground. We touch it, we do not live in it.
+
+Our angle: Maya as a maker, and Suriname as a culture most of our audience
+has never heard of. Five threads nobody has pulled:
+1. The culture. Suriname is one of the most mixed countries on earth:
+   Hindustani ("Indians like myself," she has said), Creole, Javanese,
+   Maroon, Indigenous, Chinese, Lebanese, Jewish, Brazilian. Her own people
+   came as contract laborers. The Maroons built free communities in the
+   rainforest. Those are stories about money, contracts, and freedom.
+2. The names. Icarus Geo and Daedalus Labs. In the Greek myth, Daedalus is
+   the master craftsman and inventor. He built the wings. Icarus flew too
+   close to the sun. Nobody has asked her why she named her companies after
+   an artist and his son.
+3. The words she reaches for. On December 2, 2026 she posted Rudyard
+   Kipling's poem "If" line by line. Her bio mission is "Color the World
+   Orange." She asks for her memes back. She writes, "A better Suriname is
+   not a utopia. It is a choice."
+4. Forgiveness. On October 23, 2026 she posted that she forgives those who
+   murdered her father and stole her family's wealth. That is a different
+   question from "what happened." Ask what it took to write it.
+5. Arya. Her daughter pointed at the ₿ on her RE₿EL shirt and said "Owange
+   B!" (November 29, 2026). What culture does she want to hand down?
+
+Clip targets (these are the moments to get on camera):
+- Q6 and Q7: the Maroons as the original sovereign communities.
+- Q9: why Daedalus. A myth explained in one breath travels.
+- Q15: forgiveness.
+- Q17: "a country that wouldn't need me as president."
+- Q20: "Owange B."
+
+Care notes:
+- Her father's death and the forgiveness post are hers to tell. One
+  question each, no follow-up pressure. If she pauses, let it sit.
+- She has said her life has been in danger. Do not ask where she lives or
+  travels. Her LinkedIn lists Davos; do not say it on air.
+- She is openly against NFTs, shitcoins, and Bitcoin's institutional turn.
+  Do not frame BFTA's work with any of those words. Say artists, sats,
+  value for value.
+- She backs Bitcoin Knots and BIP-110 and now contributes to BLVM. Do not
+  open the developer debate. If she raises it, let her talk and move on.
+- She was number 21 on the National Party of Suriname list in 2025 and did
+  not win a seat. Q16 handles it once, with respect.
+- Her ancestry: confirm in the pre-call that she is comfortable being
+  introduced as Hindustani Surinamese. She has said "Indians like myself"
+  on the Bitcoin Infinity Show. Use her words if she prefers others.
+
+Format note: Hold the name until "welcome to the show, Maya." Two beats per
+question. One short premise and one short question. If an answer runs
+long, do not add a follow-up. Move to the next number so the episode stays
+inside the hour. Questions 6, 7, 9, 15, and 20 earn a beat of silence after
+the answer. Let them land.
+
+
+HOST INTRO (spoken on camera before Q1)
+
+  Welcome to another episode of Share Your Bitcoin Journey presented by
+  Bitcoin for the Arts. I am Dion Wilson, the founder and executive director
+  for Bitcoin for the Arts, a 501(c)(3) nonprofit empowering artists with
+  Bitcoin grants, education, and sovereign funding tools.
+
+  Today, we have the pleasure of speaking with an entrepreneur who started
+  her first company at fifteen, a math kid who was building computers at
+  six, and one of the earliest Bitcoiners in South America. She read the
+  white paper in 2012. She has spent more than a decade trying to put a
+  whole country on a Bitcoin standard, and in 2025 she ran for president
+  to do it.
+
+  She comes from Suriname, a small country on the northern coast of South
+  America that most of the world has never heard of, where Hindustani,
+  Creole, Javanese, Maroon, Indigenous, and Chinese families have built one
+  of the most mixed cultures on earth. She is the founder of Bitcoin
+  Sranan, the founder of the Dutch-language Bitcoin community Eenentwintig,
+  and the captain of Daedalus Labs.
+
+  In this conversation, she shares her personal journey, not only the one
+  you may have heard, but the culture she comes from, the myths and poems
+  she builds by, and what she wants to hand down to her daughter. Her story
+  is fearless, unfinished, and orange all the way through.
+
+  Without further ado, welcome to the show, Maya.
+
+
+Background research (for your prep, not the show):
+- Born November 25, 1988, Paramaribo, Suriname. Hindustani Surinamese.
+- Grandfather migrated to the city and built the country's largest
+  department store (Kenwood, Siemens, Sony). Politically active. Her father
+  Winod expanded the family businesses: an airline, a wood plant, a fish
+  farm, real estate. He ran a computer store in the mid-1990s. That is
+  where she learned to program and build PCs as a child.
+- September 4, 2001: her father was murdered, days after exposing
+  corruption at De Surinaamsche Bank. The family lost almost everything.
+  She and her mother moved between relatives for two years. Her mother ran
+  the airport tax-free shop her father had started, and kept her in the
+  best schools. At six, Maya told her mother she would go to Harvard,
+  Princeton, or Yale.
+- At 15, started GreyMic Imports with her mother's help, now Quickship
+  Logistics. Studied econometrics at Erasmus University Rotterdam
+  (2006 to 2008) starting at 17. Learned MATLAB there. BBA from Hogeschool
+  Inholland and from Florida International University. At 19, back in
+  Suriname, working three jobs, and bought a house for her and her mother
+  on a 19 percent mortgage.
+- 2015: co-founded Icarus Geo with civil engineer Serge Tjin Wong Joe.
+  Roads for Newmont. Grew from about US$800,000 to US$5.8 million in three
+  years. Now builds public roads in Suriname and Guyana.
+- 2012: her friend Ed sent her the white paper. WikiLeaks was when she knew
+  no government could stop it. Joined Whalepool, an early Telegram group.
+- Yale capital markets program. Oxford Fintech Programme and Fintech Lab
+  (2018). OuroX, 2018 to 2023.
+- Daedalus Labs, incorporated in Bermuda, May 2023. Bitcoin and Nostr.
+  RESIN, a Bitcoin-based real estate investment trust. She posts about a
+  Bitcoin-backed rent-to-own model with no down payment.
+- Eenentwintig ("twenty-one" in Dutch): Dutch-language Bitcoin-only
+  podcast and community, 2023, with Diego Wolf and Diego Ameerali.
+- Bitcoin Sranan: the Suriname Bitcoin community (Telegram). Meetups,
+  merchant onboarding, events where you pay in bitcoin. Has worked with
+  the Amazon Conservation Team on bringing Bitcoin to Maroon and
+  Indigenous communities in the interior.
+- Brought Samson Mow to Suriname in late 2023 to meet President Chan
+  Santokhi. Mow encouraged her to run. 2025: Vice chair of 597Netwerken,
+  then the National Party of Suriname, number 21 on its list. No seat.
+- Has said it is hard to be taken seriously as a woman in Suriname's
+  business world (Parbode, May 2024).
+- Recent posts: Kipling's "If" (Dec 2, 2026). Forgiveness (Oct 23, 2026).
+  "I grew up on an internet where Anonymous was challenging governments"
+  (Nov 9, 2026, her most-liked recent post). "Cypherpunks write code. But
+  they also had a spine." "I wanted to build a country that wouldn't need
+  me as president." "I want my memes back." Daughter Arya, "Owange B!"
+- Culture facts for your own footing. Indentured laborers from India
+  arrived in Suriname from 1873, on the ship Lalla Rookh. June 5 is marked
+  as Indian Arrival Day. Javanese contract laborers followed from 1890.
+  Keti Koti, July 1, marks the end of slavery. The Maroons are descendants
+  of enslaved Africans who escaped the plantations and built their own
+  free communities in the rainforest. Sranan Tongo is the shared language.
+  Let her tell all of this. Do not lecture it.
+
+
+QUESTIONS
+
+Part one. Where she comes from
+
+1. Maya, welcome to Share Your Bitcoin Journey. Most of our audience has never been to Suriname, and many have never heard of it. Paint us the street you grew up on. What did it sound like, smell like, look like?
+
+2. You have described Suriname as a melting pot, and called yourself one of the Indians there. Your ancestors came across an ocean on labor contracts. What did your family pass down about that journey?
+
+3. Your grandfather moved to the city and built the largest department store in the country. Your father ran a computer store. What did you learn about building things, sitting in those stores as a little girl?
+
+4. You told your mother at six that you were going to Harvard, Princeton, or Yale, and you were already assembling PCs. Where did that weird, ambitious kid come from?
+
+5. Every culture in Suriname has its own music, food, and holidays. Which tradition is most yours, and what does it teach you that a spreadsheet cannot?
+
+Part two. The original sovereigns
+
+6. The Maroons escaped the plantations and built free communities in the rainforest, with their own law, art, and economy. Are they Suriname's first sovereign individuals?
+
+7. You have worked with the Amazon Conservation Team to bring Bitcoin to communities in the interior. What did they teach you about money that the city never did?
+
+8. A country this mixed still has to agree on one money. What happens to a culture when its money keeps losing value?
+
+Part three. The maker
+
+9. You named your companies Icarus and Daedalus. In the myth, Daedalus is the master craftsman who built the wings, and Icarus flew too close to the sun. Why those two?
+
+10. Which one are you on a hard day, Daedalus or Icarus?
+
+11. Your mission is "Color the World Orange." That is an artist's sentence, not a banker's. Where did it come from?
+
+12. You grew up on an internet of Anonymous, hacktivists, and cypherpunks, and you say you want your memes back. Were memes Bitcoin's first art form?
+
+13. Last month you posted Kipling's poem "If," line by line. Which line do you need most right now?
+
+14. You started Eenentwintig so people could learn Bitcoin in Dutch. Why does it matter that someone hears this story in their own language?
+
+Part four. The cost
+
+15. In October you wrote that you forgive the people who murdered your father and took your family's wealth. What did it take to write that sentence?
+
+16. In 2025 you ran as number 21 on the list, and you did not win a seat. What did the campaign win anyway?
+
+17. You wrote that you wanted to build a country that would not need you as president. What would that country look like for a painter or a musician in Paramaribo?
+
+18. You have said it is still hard to be taken seriously as a woman in Suriname's business world. What would you tell the fifteen-year-old girl starting her first company today?
+
+Part five. What she hands down
+
+19. Artists in Suriname face the same broken rails you have fought for a decade. Have you seen a Surinamese artist get paid in sats, and what did it change?
+
+20. Your daughter Arya pointed at the B on your shirt and said "Owange B." What culture do you want to hand her that nobody handed you?
+
+21. Last question. We ask every guest this. If a $500 to $2,000 Bitcoin micro-grant from Bitcoin for the Arts landed in your wallet tomorrow, what would it unlock for you as a creator?
