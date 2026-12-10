@@ -1,0 +1,165 @@
+RSS.COM UPLOAD DETAILS. Share Your Bitcoin Journey: Episode 2
+
+UPLOAD STATUS: Ready to paste. Audio is the YouTube cut at https://youtu.be/rTeq2sjk_CE
+Runtime is 37:01. The recording opens on Dion's welcome at 0:00. There is no separate pre-roll.
+Episode number on the form is 2. The feed already carries episodes 3 through 13. Episodes 1 and 2 are the open numbers. The "Last episode: 13" line on the form is the highest number already used.
+
+
+=== EPISODE TITLE ===
+
+Ethan Turer: Bitcoin Is Vegan
+
+
+=== EPISODE TITLE (BACKUP OPTIONS) ===
+
+- Ethan Turer: Everyone Is an Economic Vegan
+- Ethan Turer: From Robinhood to a Hardware Wallet
+- Bitcoin Is Vegan: Ethan Turer on Ethics and Sound Money
+
+
+=== EPISODE NUMBER ===
+
+2
+
+
+=== SEASON NUMBER ===
+
+1
+
+
+=== EPISODE TYPE ===
+
+Full
+
+
+=== EXPLICIT ===
+
+No
+
+
+=== AI CONTENT DECLARATION ===
+
+No. Human interview. Human produced. No AI content.
+
+
+=== PUBLICATION DATE ===
+
+Publish when the audio file is in, or schedule it. He is uploading this now.
+
+
+=== DESCRIPTION ===
+
+Ethan Turer found Bitcoin in 2018 because the job required it. He was a college intern at an artificial intelligence company, hired to help predict cryptocurrency prices. The company used swarming, modeled on bees, to pool what a crowd already knew. One result was a call on the Kentucky Derby superfecta. Bitcoin was new to him, so he went and learned it.
+
+He started on Robinhood, read The Bitcoin Standard, and saw that it was history, politics, and money at once. He wrote The Next Gold Rush: The Future of Investing in People, about anyone being able to issue a currency, and he turned that book into an NFT by trying it. A chapter used Bernie Sanders as the example of a politician with a coin. Years later he watched that idea come back as a grift.
+
+GameStop finished the lesson. He was a retail buyer on an app, and Robinhood halted the buys. He took his money off Robinhood and bought his first hardware wallet. That is when he became a Bitcoin maximalist.
+
+His next book is Bitcoin is Vegan. He has been vegan since 2016, for the animals, and he calls himself a junk food vegan. The case is about ethics. Fiat, he says, subsidizes industries he refuses to fund, including animal agriculture and the military. Bitcoin subsidizes nothing. He calls the habit economic veganism: every purchase is a vote. He is living on a vegan Bitcoin standard. In Los Angeles, at a meetup called Vegan Bitcoin, a restaurant owner told him she wanted cold hard cash. He asked which system she would rather keep her work in.
+
+In this episode of Share Your Bitcoin Journey, Bitcoin For The Arts founder Dion Wilson talks with Ethan about Jeff Booth and The Price of Tomorrow, prices drifting toward zero when they are counted in bitcoin, and what he would tell a writer who has only seen the headlines.
+
+This conversation is education. It is not financial, dietary, or legal advice.
+
+Watch: https://youtu.be/rTeq2sjk_CE
+
+IN THIS EPISODE:
+- Swarming, and a call on the Kentucky Derby
+- Hired to predict Bitcoin while it was still new to him
+- Robinhood, The Bitcoin Standard, and six months in
+- The Next Gold Rush, and turning the book into an NFT
+- A chapter on Berniecoin
+- GameStop, the halt, and the first hardware wallet
+- Ten years vegan, for the animals
+- A junk food vegan, and an ethics argument
+- Why he says everyone is an economic vegan
+- Bitcoin as money that subsidizes nothing
+- Jeff Booth, The Price of Tomorrow, and prices in bitcoin
+- Living on a vegan Bitcoin standard
+- The Los Angeles restaurant owner who wanted cash
+- What he would tell a skeptical writer
+- Where to find him
+
+FIND ETHAN TURER:
+Website: https://ethanturer.com
+Instagram: https://www.instagram.com/bitcoinisvegan/
+X: https://x.com/ethan_turer
+
+ABOUT BITCOIN FOR THE ARTS:
+Bitcoin For The Arts, Inc. is a 501(c)(3) nonprofit empowering artists with Bitcoin grants, education, and sovereign funding tools. The first nonprofit paying artists exclusively in Bitcoin.
+
+Website: https://www.bitcoinforthearts.org
+Donate: https://www.bitcoinforthearts.org/donate
+Join the Sovereign Circle: https://www.bitcoinforthearts.org/donate/monthly
+Stories: https://www.bitcoinforthearts.org/stories
+Apply for a grant: https://www.bitcoinforthearts.org/grants/apply
+Substack: https://substack.com/@bitcoinforthearts
+X: https://x.com/Bitcoinfta
+Nostr: https://primal.net/p/npub15rnn220qfdyhpgv9apjt38nadc0dzj8a7zpcrd2q4spq5apvvt2suswnaw
+
+
+=== KEYWORDS ===
+
+Bitcoin, Bitcoin For The Arts, Ethan Turer, Bitcoin is Vegan, sound money, vegan, self-custody, GameStop, Robinhood, Share Your Bitcoin Journey, Dion Wilson, The Next Gold Rush
+
+
+=== LOCATION ===
+
+What this episode is about: Los Angeles, California
+Where this episode was made: leave blank. The tape does not name the recording city.
+
+
+=== EPISODE ARTWORK ===
+
+Use the show artwork already on rss.com. There is no episode-specific cover in the repo for this recording.
+
+
+=== CHAPTERS ===
+
+Titles are inside the 45-character rss.com cap. Attach https://ethanturer.com to the closing chapter.
+
+0:00 Cold open
+1:43 Welcome, Ethan
+2:06 An AI job and the Derby
+4:21 Robinhood and the rabbit hole
+6:49 A book about investing in people
+9:53 GameStop, then a hardware wallet
+14:14 Ten years vegan
+17:02 Why Bitcoin is vegan
+18:47 Jeff Booth and deflation
+22:49 A vegan Bitcoin standard
+23:55 The restaurant owner in LA
+28:43 Sound money and the artist
+30:03 Advice for a skeptical writer
+35:17 Where to find Ethan
+
+
+=== VALUE 4 VALUE (optional) ===
+
+If a split is turned on, match the earlier episodes: 90 percent to Bitcoin For The Arts, 10 percent to the guest.
+His Nostr profile lists ethanturer@cluborange.org. Confirm that address with him before enabling the split.
+
+
+=== SOCIAL COPY ===
+
+X:
+Episode 2 of Share Your Bitcoin Journey is on the podcast feed. Writer Ethan Turer (@ethan_turer) on the internship that sent him into Bitcoin, the day he left Robinhood, and why his next book is called Bitcoin is Vegan. ethanturer.com
+
+Nostr and Substack Notes:
+Episode 2 of Share Your Bitcoin Journey is live. Ethan Turer was hired in college to help predict cryptocurrency prices, bought his first coins on Robinhood, and took them off the app when GameStop showed him whose side the app was on. He has been vegan since 2016. His next book, Bitcoin is Vegan, argues that sound money is a vote against the industries fiat keeps cheap. Instagram: @bitcoinisvegan. ethanturer.com
+
+Facebook:
+Ethan Turer found Bitcoin because an artificial intelligence company hired a college intern to help predict the price. He bought on Robinhood. He read The Bitcoin Standard. He wrote The Next Gold Rush: The Future of Investing in People, and he turned that book into an NFT by trying it. Then GameStop happened, Robinhood halted the buys, and he moved his money to a hardware wallet. He has been vegan since 2016, and his next book is Bitcoin is Vegan. The case is simple. Fiat subsidizes what he will not fund. Bitcoin subsidizes nothing. Episode 2 of Share Your Bitcoin Journey is his story. Watch: https://youtu.be/rTeq2sjk_CE Website: https://ethanturer.com
+
+
+=== NOTES BEFORE PASTING ===
+
+- Spelling is Ethan Turer (T-U-R-E-R). The auto transcript heard "Turr" and "Tur." Site: https://ethanturer.com. X: @ethan_turer. Instagram: @bitcoinisvegan. All three resolve.
+- The cold open on this recording says he found Bitcoin in 2015. On the tape he says 2018, the year it hit $20,000 and the year of that internship. The show notes use 2018.
+- He corrects the Trump coin line on the tape. The chapter in The Next Gold Rush uses Bernie Sanders as the example. He says the same idea could apply to any president, and he calls what followed a grift. The notes follow his correction.
+- He confirms on the tape that he turned the book into an NFT. The cold open calls him the first author to do it. That "first" is the intro's line. The notes say he turned the book into an NFT.
+- Authorpreneur 101 is his series. It is named in the cold open and listed on ethanturer.com. It is left out of the episode summary because the conversation never gets to it.
+- The YouTube description still says he has no X account. He gives X on the tape, and @ethan_turer is live. Use the links in this file on rss.com.
+- "Lost 99 percent of its purchasing power" is his figure for the dollar over 50 years. It stays in his voice if you add it. It is not in the summary above.
+- Description length is under the 4,000-character rss.com limit.
+- Chapter titles are 45 characters or fewer. Runtime and chapters come from the VTT and the 37:01 YouTube cut.
