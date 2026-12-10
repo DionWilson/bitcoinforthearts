@@ -49,36 +49,32 @@ Publish when the audio file is in, or schedule it. He is uploading this now.
 
 === DESCRIPTION ===
 
-Ethan Turer found Bitcoin in 2018 because the job required it. He was a college intern at an artificial intelligence company, hired to help predict cryptocurrency prices. The company used swarming, modeled on bees, to pool what a crowd already knew. One result was a call on the Kentucky Derby superfecta. Bitcoin was new to him, so he went and learned it.
+Ethan Turer found Bitcoin in 2018 because the job required it. A college internship at an artificial intelligence company put him on predicting cryptocurrency prices. The company used swarming, modeled on bees, to pool what a crowd knew, including a call on the Kentucky Derby superfecta. Bitcoin was new to him, so he learned it.
 
-He started on Robinhood, read The Bitcoin Standard, and saw that it was history, politics, and money at once. He wrote The Next Gold Rush: The Future of Investing in People, about anyone being able to issue a currency, and he turned that book into an NFT by trying it. A chapter used Bernie Sanders as the example of a politician with a coin. Years later he watched that idea come back as a grift.
+He started on Robinhood and read The Bitcoin Standard. He wrote The Next Gold Rush: The Future of Investing in People, about anyone being able to issue a currency, and he turned that book into an NFT by trying it. A chapter used Bernie Sanders as the example of a politician with a coin. Years later he watched that idea come back as a grift.
 
-GameStop finished the lesson. He was a retail buyer on an app, and Robinhood halted the buys. He took his money off Robinhood and bought his first hardware wallet. That is when he became a Bitcoin maximalist.
+GameStop finished the lesson. Robinhood halted the buys. He took his money off the app, bought his first hardware wallet, and became a Bitcoin maximalist.
 
-His next book is Bitcoin is Vegan. He has been vegan since 2016, for the animals, and he calls himself a junk food vegan. The case is about ethics. Fiat, he says, subsidizes industries he refuses to fund, including animal agriculture and the military. Bitcoin subsidizes nothing. He calls the habit economic veganism: every purchase is a vote. He is living on a vegan Bitcoin standard. In Los Angeles, at a meetup called Vegan Bitcoin, a restaurant owner told him she wanted cold hard cash. He asked which system she would rather keep her work in.
+His next book is Bitcoin is Vegan. He has been vegan since 2016, for the animals, and he calls himself a junk food vegan. Fiat, he says, subsidizes animal agriculture and the military. Bitcoin subsidizes nothing. He calls that economic veganism: every purchase is a vote. He is living on a vegan Bitcoin standard. In Los Angeles, at a meetup called Vegan Bitcoin, a restaurant owner told him she wanted cold hard cash. He asked which system she would rather keep her work in.
 
-In this episode of Share Your Bitcoin Journey, Bitcoin For The Arts founder Dion Wilson talks with Ethan about Jeff Booth and The Price of Tomorrow, prices drifting toward zero when they are counted in bitcoin, and what he would tell a writer who has only seen the headlines.
+In this episode of Share Your Bitcoin Journey, Bitcoin For The Arts founder Dion Wilson talks with Ethan about Jeff Booth and The Price of Tomorrow, and what he would tell a writer who has only seen the headlines.
 
 This conversation is education. It is not financial, dietary, or legal advice.
 
 Watch: https://youtu.be/rTeq2sjk_CE
 
 IN THIS EPISODE:
-- Swarming, and a call on the Kentucky Derby
-- Hired to predict Bitcoin while it was still new to him
-- Robinhood, The Bitcoin Standard, and six months in
-- The Next Gold Rush, and turning the book into an NFT
+- Hired to predict Bitcoin
+- Robinhood and The Bitcoin Standard
+- The Next Gold Rush, turned into an NFT
 - A chapter on Berniecoin
-- GameStop, the halt, and the first hardware wallet
-- Ten years vegan, for the animals
-- A junk food vegan, and an ethics argument
-- Why he says everyone is an economic vegan
-- Bitcoin as money that subsidizes nothing
-- Jeff Booth, The Price of Tomorrow, and prices in bitcoin
-- Living on a vegan Bitcoin standard
-- The Los Angeles restaurant owner who wanted cash
-- What he would tell a skeptical writer
-- Where to find him
+- GameStop and the first hardware wallet
+- Ten years vegan
+- Why Bitcoin is vegan
+- Jeff Booth and The Price of Tomorrow
+- A vegan Bitcoin standard
+- The restaurant owner in Los Angeles
+- Advice for a skeptical writer
 
 FIND ETHAN TURER:
 Website: https://ethanturer.com
@@ -86,16 +82,12 @@ Instagram: https://www.instagram.com/bitcoinisvegan/
 X: https://x.com/ethan_turer
 
 ABOUT BITCOIN FOR THE ARTS:
-Bitcoin For The Arts, Inc. is a 501(c)(3) nonprofit empowering artists with Bitcoin grants, education, and sovereign funding tools. The first nonprofit paying artists exclusively in Bitcoin.
+Bitcoin For The Arts, Inc. is a 501(c)(3) nonprofit empowering artists with Bitcoin grants, education, and sovereign funding tools.
 
 Website: https://www.bitcoinforthearts.org
 Donate: https://www.bitcoinforthearts.org/donate
-Join the Sovereign Circle: https://www.bitcoinforthearts.org/donate/monthly
-Stories: https://www.bitcoinforthearts.org/stories
 Apply for a grant: https://www.bitcoinforthearts.org/grants/apply
-Substack: https://substack.com/@bitcoinforthearts
 X: https://x.com/Bitcoinfta
-Nostr: https://primal.net/p/npub15rnn220qfdyhpgv9apjt38nadc0dzj8a7zpcrd2q4spq5apvvt2suswnaw
 
 
 === KEYWORDS ===
@@ -161,5 +153,5 @@ Ethan Turer found Bitcoin because an artificial intelligence company hired a col
 - Authorpreneur 101 is his series. It is named in the cold open and listed on ethanturer.com. It is left out of the episode summary because the conversation never gets to it.
 - The YouTube description still says he has no X account. He gives X on the tape, and @ethan_turer is live. Use the links in this file on rss.com.
 - "Lost 99 percent of its purchasing power" is his figure for the dollar over 50 years. It stays in his voice if you add it. It is not in the summary above.
-- Description length is under the 4,000-character rss.com limit.
+- Episode notes are the DESCRIPTION block only. Chapters, keywords, and social copy stay out of that box. The first paste ran long because more than the notes went into the field. This cut is under 3,000 characters, inside the 4,000 limit.
 - Chapter titles are 45 characters or fewer. Runtime and chapters come from the VTT and the 37:01 YouTube cut.
