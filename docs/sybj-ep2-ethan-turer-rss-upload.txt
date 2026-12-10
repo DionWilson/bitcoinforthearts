@@ -108,22 +108,24 @@ Use the show artwork already on rss.com. There is no episode-specific cover in t
 
 === CHAPTERS ===
 
-Titles are inside the 45-character rss.com cap. Attach https://ethanturer.com to the closing chapter.
+Titles are inside the 45-character rss.com cap. The form wants From, To, and Title. One link, on the closing chapter: https://ethanturer.com
+Times are for the 37:00 audio file. PAID ads can shift what a listener hears later. They do not change these times on the file.
 
-0:00 Cold open
-1:43 Welcome, Ethan
-2:06 An AI job and the Derby
-4:21 Robinhood and the rabbit hole
-6:49 A book about investing in people
-9:53 GameStop, then a hardware wallet
-14:14 Ten years vegan
-17:02 Why Bitcoin is vegan
-18:47 Jeff Booth and deflation
-22:49 A vegan Bitcoin standard
-23:55 The restaurant owner in LA
-28:43 Sound money and the artist
-30:03 Advice for a skeptical writer
-35:17 Where to find Ethan
+00:00:00 to 00:01:40  Cold open
+00:01:40 to 00:02:06  Welcome, Ethan
+00:02:06 to 00:04:16  An AI job and the Derby
+00:04:16 to 00:06:44  Robinhood and the rabbit hole
+00:06:44 to 00:09:53  A book about investing in people
+00:09:53 to 00:14:14  GameStop, then a hardware wallet
+00:14:14 to 00:17:02  Ten years vegan
+00:17:02 to 00:18:47  Why Bitcoin is vegan
+00:18:47 to 00:22:49  Jeff Booth and deflation
+00:22:49 to 00:23:55  A vegan Bitcoin standard
+00:23:55 to 00:28:43  The restaurant owner in LA
+00:28:43 to 00:30:03  Sound money and the artist
+00:30:03 to 00:35:17  Advice for a skeptical writer
+00:35:17 to 00:37:00  Where to find Ethan
+  Link: https://ethanturer.com
 
 
 === VALUE 4 VALUE (optional) ===
