@@ -49,6 +49,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/stories/a13mw-zap-animations',
     '/stories/matt-finlay',
     '/stories/benjamin-ella',
+    '/stories/no-good-kid',
+    '/stories/petenas',
     '/stories/share-your-story',
     '/art-zap-weekend',
     '/donate',

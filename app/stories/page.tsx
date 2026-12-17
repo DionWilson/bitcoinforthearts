@@ -411,6 +411,26 @@ const storiesData: StoryItem[] = [
     ],
     link: "/stories/no-good-kid",
   },
+  {
+    type: "article",
+    title: "PeteNas \u2013 The Patience of the Question",
+    teaser:
+      "Most Bitcoin books begin with an author who knows. PeteNas begins with a boy who does not. The Greek writer and illustrator behind the Bitcoin in Simple Words trilogy builds his books around a character named Alex, whose defining quality is that he has not yet understood anything \u2014 and the books do not rush him. That refusal to rush is the whole of the art.",
+    byline: "Bitcoin For The Arts, Inc.",
+    profileImage: {
+      src: "/petenas-logo.png",
+      alt: "The circular PeteNas monogram, gold initials on a navy field",
+    },
+    images: [
+      {
+        src: "/petenas-bitcoin-simple-words-book1-cover.jpg",
+        alt: "Bitcoin in Simple Words, Book 1: What Is Bitcoin, Really? English edition cover, showing Alex with a backpack looking out over a mountain valley",
+        caption:
+          "\u201CBitcoin in Simple Words\u201D, Book 1, English edition. Image courtesy of PeteNas.",
+      },
+    ],
+    link: "/stories/petenas",
+  },
 ];
 
 /* ------------------------------------------------------------------ */
