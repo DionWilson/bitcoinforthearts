@@ -15,6 +15,9 @@ const links = {
   x: "https://x.com/BTCsimplewords",
 };
 
+const extLink =
+  "underline decoration-accent/40 underline-offset-2 transition-colors hover:text-accent hover:decoration-accent";
+
 export default function PeteNasPage() {
   return (
     <main className="min-h-screen bg-background">
@@ -181,10 +184,19 @@ export default function PeteNasPage() {
 
           <p>
             His own favorite piece is not a book at all.{" "}
-            <em>Alex&rsquo;s Bitcoin Adventure</em>, hosted on his site, turns
-            the trilogy&rsquo;s structure into something the reader walks
-            through directly. A Bitcoin symbol begins in gray, and each
-            check-in lights another stop in orange until the mark fills in.{" "}
+            <a
+              href={links.adventure}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={extLink}
+            >
+              <em>Alex&rsquo;s Bitcoin Adventure</em>
+            </a>
+            , hosted on his site, turns the trilogy&rsquo;s structure into
+            something the reader walks through directly. A Bitcoin symbol
+            begins in gray, and each check-in lights another stop in orange
+            until the mark fills in. Readers can check in once a day. Every
+            25 check-ins earn them a free chapter from Book 1.{" "}
             <em>
               &ldquo;In the book, you follow Alex&rsquo;s story. Here, you get
               a little journey of your own.&rdquo;
