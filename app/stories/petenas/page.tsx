@@ -108,6 +108,7 @@ export default function PeteNasPage() {
               src="/petenas-logo.png"
               alt="The circular PeteNas monogram, gold initials on a navy field"
               caption="PeteNas logo. Image courtesy of PeteNas."
+              aspectRatio="1 / 1"
             />
           </div>
 
@@ -141,11 +142,12 @@ export default function PeteNasPage() {
           </p>
 
           {/* Book 1 cover */}
-          <div className="my-12 mx-auto max-w-md">
+          <div className="my-12 mx-auto max-w-sm">
             <FramedImage
               src="/petenas-bitcoin-simple-words-book1-cover.jpg"
               alt="Bitcoin in Simple Words, Book 1: What Is Bitcoin, Really? English edition cover, showing Alex with a backpack looking out over a mountain valley"
               caption="Bitcoin in Simple Words, Book 1, English edition. Image courtesy of PeteNas."
+              aspectRatio="2 / 3"
             />
           </div>
 
