@@ -5,13 +5,21 @@ type FramedImageProps = {
   alt: string;
   caption?: string;
   objectPosition?: string;
+  /** CSS aspect ratio for the frame, such as "2 / 3" for a portrait image. Defaults to landscape. */
+  aspectRatio?: string;
 };
 
-export default function FramedImage({ src, alt, caption, objectPosition }: FramedImageProps) {
+export default function FramedImage({
+  src,
+  alt,
+  caption,
+  objectPosition,
+  aspectRatio = "4 / 3",
+}: FramedImageProps) {
   return (
     <figure className="group">
       <div className="overflow-hidden border-[8px] border-[#d4af37] bg-[#f5f0e8] p-2 shadow-[4px_6px_20px_rgba(0,0,0,0.25)] transition-transform duration-300 ease-out group-hover:scale-105">
-        <div className="relative aspect-[4/3] w-full overflow-hidden">
+        <div className="relative w-full overflow-hidden" style={{ aspectRatio }}>
           <Image
             src={src}
             alt={alt}
