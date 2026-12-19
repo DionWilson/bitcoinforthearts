@@ -148,6 +148,9 @@ brand-kit/
 │   │                                  Two sizes per URL — full file = 1024px (print
 │   │                                  master), `-512.png` = 512px (web/social).
 │   ├── donate.png + donate-512.png             /donate
+│   ├── BFTA-QR-donate-logo-orange.png          /donate, orange on cream with the main
+│   │                                            lockup centered (2000px, print). Built for
+│   │                                            the Stackchain ad (Dec 2026)
 │   ├── art-zap-weekend.png + -512.png          /art-zap-weekend
 │   ├── home.png + home-512.png                 / (homepage)
 │   ├── volunteer.png + volunteer-512.png       /get-involved
