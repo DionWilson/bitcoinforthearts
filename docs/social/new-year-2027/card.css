@@ -1,0 +1,134 @@
+@font-face {
+  font-family: "BFTA Sans";
+  src: url("fonts/Inter-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "BFTA Sans";
+  src: url("fonts/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "BFTA Sans";
+  src: url("fonts/Inter-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #000000;
+}
+
+body {
+  font-family: "BFTA Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #000000;
+}
+
+.orange {
+  background: #FF4F14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.logo {
+  display: block;
+  width: auto;
+  height: auto;
+}
+
+.stage {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #000000;
+}
+
+.kicker {
+  margin: 0;
+  color: #FF4F14;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+}
+
+h1 {
+  margin: 0;
+  color: #FFFAF0;
+  font-weight: 300;
+  text-transform: uppercase;
+  line-height: 0.86;
+  letter-spacing: -0.015em;
+}
+
+.year {
+  margin: 0;
+  color: #B3FF48;
+  font-weight: 300;
+  line-height: 0.8;
+  letter-spacing: -0.03em;
+}
+
+.rule {
+  display: flex;
+  flex: 0 0 auto;
+}
+
+.rule .bar {
+  background: #FFFAF0;
+  flex: 1 1 auto;
+}
+
+.rule .tip {
+  background: #B3FF48;
+  flex: 0 0 auto;
+}
+
+.blurb {
+  margin: 0;
+  color: #FFFAF0;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.foot {
+  background: #FFFAF0;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.foot .url {
+  color: #000000;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.foot .tag {
+  color: #FF4F14;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
